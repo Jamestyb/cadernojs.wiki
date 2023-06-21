@@ -12,8 +12,7 @@ chamamos a tag script no nosso codigo.
 
 Dentro do script colocamos 3 funções, que serviram para mudar o estado da lampada
 
-  <script>
-function mudaRED(){
+  <script>function mudaRED(){
     document.getElementById('myImage').src='led_red.png'
 }
 
@@ -23,8 +22,6 @@ function mudaGRE(){
 
 function mudaIMG(img){
     document.getElementById('myImage').src=img;
-}
-
- </script>  
+}</script>  
 
 e esta pronto voce tem uma lampada que acende e apaga, utilizr css para deixar sua pagina mais bonita
